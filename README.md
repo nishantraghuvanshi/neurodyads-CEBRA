@@ -68,9 +68,11 @@ pip install -r requirements.txt
 
 ### Running the Notebooks
 
+**Notebook 07 is the main pre-task submission.** Notebooks 08-10 are additional work I did to strengthen the results with statistical validation, better preprocessing, and hyperparameter optimization.
+
 Run in order. Each notebook builds on the outputs of the previous one.
 
-1. **Notebook 07** (Baseline): Loads raw EEG, applies DIN1 segmentation with positional indexing, removes VREF, concatenates speaker + listener (128 channels), trains CEBRA with time_delta conditioning, decodes with Ridge regression. Saves the trained model and embeddings to `brain-to-brain-pretrained/`.
+1. **Notebook 07** (Main Task): Loads raw EEG, applies DIN1 segmentation with positional indexing, removes VREF, concatenates speaker + listener (128 channels), trains CEBRA with time_delta conditioning, decodes with Ridge regression. Saves the trained model and embeddings to `brain-to-brain-pretrained/`.
 
 2. **Notebook 08** (Validation): Loads saved model and embeddings. Runs permutation testing (1000 iterations), computes bootstrap confidence intervals, generates classification metrics (accuracy, precision, recall, F1, AUC-ROC).
 

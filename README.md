@@ -54,7 +54,9 @@ All notebooks were developed and executed on **Kaggle** (free GPU/TPU runtime). 
 ### Setup (Local)
 
 ```bash
-pip install mne cebra torch scikit-learn numpy scipy matplotlib
+git clone https://github.com/nishantraghuvanshi/neurodyads-CEBRA.git
+cd neurodyads-CEBRA
+pip install -r requirements.txt
 ```
 
 ### Setup (Kaggle)
